@@ -22,4 +22,4 @@ TextArray -> 두개의 텍스트파일 한 줄씩 교대로 출력하기
 
 Third_comb_Papamain.py -> PaPago.py + Second~.py
 
-
+fourth_output.py -> 메인 기능 완성.
